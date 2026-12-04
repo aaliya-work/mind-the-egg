@@ -15,7 +15,6 @@ policy anywhere: it's all geometry, control and grounding. It was evaluated over
 commands it is supposed to refuse.
 
 <img src="docs/demo.gif" width="49%"> <img src="docs/demo_stack.gif" width="49%">
-"prompt: carefully put the sponge in the bowl and then gently put the egg on the sponge and then firmly push the red block next to the bowl"
 
 
 ## How it works
