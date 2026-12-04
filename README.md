@@ -1,4 +1,4 @@
-# Say It Gently
+# Mind the Egg
 
 **Language-conditioned, force-aware manipulation on a simulated Franka Panda (MuJoCo).**
 
