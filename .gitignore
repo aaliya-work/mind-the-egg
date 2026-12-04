@@ -1,0 +1,13 @@
+# results and recordings (regenerate with the scripts)
+outputs/
+*.mp4
+__pycache__/
+*.pyc
+*.zip
+
+# robot model files come from MuJoCo Menagerie (scripts/setup_models.sh); only our scene is committed
+models/*
+!models/tabletop.xml
+
+# notes for the coding assistant
+CLAUDE.md

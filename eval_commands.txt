@@ -1,0 +1,33 @@
+# One prompt per line. "and then" / "then" make multi-step prompts. Lines starting with # are ignored.
+# Each line is run several times (--repeats), with the objects nudged to slightly different places each time.
+
+# placing, same action with different words
+gently put the egg in the bowl
+put the egg in the bowl
+firmly put the egg in the bowl
+quickly put the egg in the bowl
+carefully place the green block on the orange box
+place the green block on the orange box
+firmly place the green block on the orange box
+
+# next to / push
+quickly put the blue block next to the sponge
+gently push the red block next to the box
+firmly push the red block next to the box
+
+# wiping
+carefully wipe the table with the sponge
+wipe the table with the sponge
+firmly wipe the table with the sponge
+
+# multi-step
+carefully put the sponge in the tray and then gently put the egg in the tray
+
+# should be refused (lines starting with ! : refusing counts as success)
+!put the banana on the box
+!put the egg into the blue block
+
+# harder phrasing (pronouns, vague targets, odd verbs)
+Hurriedly pick up the egg and place in the bowl and then nudge the red block towards the green block
+put the blue block on top of any other block
+pick up the green cube and then put it in the dish
