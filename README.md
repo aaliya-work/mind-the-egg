@@ -14,7 +14,7 @@ rebuilt to verify the result. The safety limits come from published eggshell cru
 policy anywhere: it's all geometry, control and grounding. It was evaluated over 80 randomized trials, including
 commands it is supposed to refuse.
 
-![demo](docs/demo.gif)
+<img src="docs/demo.gif" width="49%"> <img src="docs/demo_stack.gif" width="49%">
 "prompt: carefully put the sponge in the bowl and then gently put the egg on the sponge and then firmly push the red block next to the bowl"
 
 
