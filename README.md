@@ -16,17 +16,6 @@ commands it is supposed to refuse.
 
 ![demo](docs/demo.gif)
 
-## Results
-
-<img src="docs/results.png" width="100%">
-
-95 runs (19 prompts × 5 repeats, objects moved up to 2 cm at random each run):
-
-- **94 / 95 runs succeeded.** Refusals (asking for a banana, or putting an egg *inside* a block) count as success.
-- **The force follows the word:** median error 6% between asked and measured push over 84 contacts:
-  about 2 N for *gently*, 6 N with no adverb, 18–20 N for *firmly*.
-- **The egg** (breaks above 39 N, from published crush tests) survived 29 of 30 handlings. The one break was
-  *"firmly put the egg in the bowl"*: a 20 N push plus a firm grip can exceed what an egg takes. The word matters.
 
 ## How it works
 
@@ -75,8 +64,20 @@ python scripts/evaluate.py eval_commands.txt --repeats 5   # 4. the numbers abov
 python scripts/make_figures.py               # 5. the results figure
 ```
 
-Optional local LLM for unusual phrasings: install [Ollama](https://ollama.com), run `ollama pull llama3.2`,
+-> local LLM for unusual phrasings: install [Ollama](https://ollama.com), run `ollama pull llama3.2`,
 then `python scripts/talk.py --parser ollama`.
+
+## Results
+
+<img src="docs/results.png" width="100%">
+
+95 runs (19 prompts × 5 repeats, objects moved up to 2 cm at random each run):
+
+- **94 / 95 runs succeeded.** Refusals (asking for a banana, or putting an egg *inside* a block) count as success.
+- **The force follows the word:** median error 6% between asked and measured push over 84 contacts:
+  about 2 N for *gently*, 6 N with no adverb, 18–20 N for *firmly*.
+- **The egg** (breaks above 39 N, from published crush tests) survived 29 of 30 handlings. The one break was
+  *"firmly put the egg in the bowl"*: a 20 N push plus a firm grip can exceed what an egg takes. The word matters.
 
 ## Limitations (honest list)
 
@@ -90,19 +91,6 @@ then `python scripts/talk.py --parser ollama`.
 - **Small world:** seven known objects on one table.
 - The egg "breaks" by a force rule; it does not crack or deform.
 
-## Files
-
-| file | what it does |
-|---|---|
-| `scripts/calibrate_camera.py` | AprilTag hand-eye calibration |
-| `scripts/scene_graph.py` | camera image → objects, positions, relations |
-| `scripts/impedance.py` | Cartesian and joint impedance controllers |
-| `scripts/adverbs.py` | command reading, adverb → settings, fragile-object safety |
-| `scripts/skills.py` | pick, place, push, wipe, and running a command end to end |
-| `scripts/talk.py` | interactive prompt with video recording |
-| `scripts/evaluate.py` | runs a file of prompts many times and saves the numbers |
-| `scripts/make_figures.py` | the results figure |
-| `models/tabletop.xml` | the scene (robot model comes from MuJoCo Menagerie) |
 
 ## Credits
 
