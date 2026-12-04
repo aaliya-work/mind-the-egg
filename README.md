@@ -15,7 +15,6 @@ policy anywhere: it's all geometry, control and grounding. It was evaluated over
 commands it is supposed to refuse.
 
 ![demo](docs/demo.gif)
-<img src="docs/demo.gif" width="100%">
 
 ## Results
 
