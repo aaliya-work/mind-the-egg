@@ -15,19 +15,19 @@ policy anywhere: it's all geometry, control and grounding. It was evaluated over
 commands it is supposed to refuse.
 
 ![demo](docs/demo.gif)
+<img src="docs/demo.gif" width="100%">
 
 ## Results
 
-![results](docs/results.png)
+<img src="docs/results.png" width="100%">
 
-80 runs (16 prompts × 5 repeats, objects moved up to 2 cm at random each run):
+95 runs (19 prompts × 5 repeats, objects moved up to 2 cm at random each run):
 
-- **79 / 80 runs succeeded.** Refusals (asking for a banana, or putting an egg *inside* a block) count as success.
-- **The force follows the word:** measured push was about 2.0–2.5 N for *gently* (asked 2 N), about 6 N with
-  no adverb (asked 6 N), and 18–20 N for *firmly* (asked 20 N).
-- **The egg** (breaks above 39 N, from published egg crush tests) survived every *gently*, *quickly* and normal
-  run. *"Firmly put the egg in the bowl"* broke it once in 5 runs: a 20 N push plus a firm grip can exceed what
-  an egg takes. That is the point of the project: the word matters.
+- **94 / 95 runs succeeded.** Refusals (asking for a banana, or putting an egg *inside* a block) count as success.
+- **The force follows the word:** median error 6% between asked and measured push over 84 contacts:
+  about 2 N for *gently*, 6 N with no adverb, 18–20 N for *firmly*.
+- **The egg** (breaks above 39 N, from published crush tests) survived 29 of 30 handlings. The one break was
+  *"firmly put the egg in the bowl"*: a 20 N push plus a firm grip can exceed what an egg takes. The word matters.
 
 ## How it works
 
